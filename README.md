@@ -26,8 +26,12 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-2f8ae0?style=flat-square&logo=typescript&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-e0942f?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-bc1cd9?style=flat-square&logo=css3&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-0fb4ba?style=flat-square&logo=arduino&logoColor=white)
 
 **Frameworks**
+
+![Node-Red](https://img.shields.io/badge/Node-Red-ba0f31?style=flat-square&logo=nodeRed&logoColor=white)
+
 ---
 <!--
 **javiuri17/javiuri17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
