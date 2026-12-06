@@ -19,7 +19,15 @@
 
 ## Tech Stack
 
+**Languages**
+![Java](https://img.shields.io/badge/Java-a88b45?style=flat-square&logo=java&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-804db0?style=flat-square&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-e8e23a?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-2f8ae0?style=flat-square&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-e0942f?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-bc1cd9?style=flat-square&logo=css3&logoColor=white)
 
+**Frameworks**
 ---
 <!--
 **javiuri17/javiuri17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
