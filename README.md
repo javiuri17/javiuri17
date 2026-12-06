@@ -1,4 +1,4 @@
-## Hi there 👋
+<h1 align="center"> Hi, I'm Javier Burgos Uriarte👋</h1>
 
 <!--
 **javiuri17/javiuri17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
