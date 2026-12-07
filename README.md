@@ -27,9 +27,10 @@
 - ⚡ Fun fact: I love 📕 reading, 🎞️ films and 🎮 video games.
 ---
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 **Languages**
+
 ![Java](https://img.shields.io/badge/Java-a88b45?style=flat-square&logo=java&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-804db0?style=flat-square&logo=php&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-e8e23a?style=flat-square&logo=javascript&logoColor=black)
@@ -39,6 +40,7 @@
 ![Arduino](https://img.shields.io/badge/Arduino-0fb4ba?style=flat-square&logo=arduino&logoColor=white)
 
 **Frameworks**
+
 ![Node-Red](https://img.shields.io/badge/Node-Red-ba0f31?style=flat-square&logo=nodeRed&logoColor=white)
 ![React](https://img.shields.io/badge/React-0f72a3?style=flat-square&logo=react&logoColor=white)
 ---
