@@ -1,6 +1,6 @@
 <h1 align="center"> Hi, I'm Javier Burgos Uriarte👋</h1>
 
-<p align="left"> 
+<p align="center"> 
   <a href="https://www.linkedin.com/in/javier-burgos-uriarte/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
   <a href="https://github.com/javiuri17">
@@ -31,7 +31,7 @@
 **Frameworks**
 
 ![Node-Red](https://img.shields.io/badge/Node-Red-ba0f31?style=flat-square&logo=nodeRed&logoColor=white)
-
+![React](https://img.shields.io/badge/React-0f72a3?style=flat-square&logo=react&logoColor=white)
 ---
 <!--
 **javiuri17/javiuri17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
