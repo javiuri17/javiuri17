@@ -1,4 +1,4 @@
-<h1 align="center"> Hi, I'm Javier Burgos Uriarte👋</h1>
+<h1 align="center">👋 Hi, I'm Javier Burgos Uriarte</h1>
 
 <p align="center">
   <b>Full-Stack Junior Developer</b>
