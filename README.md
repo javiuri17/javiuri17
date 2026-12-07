@@ -1,5 +1,10 @@
 <h1 align="center"> Hi, I'm Javier Burgos Uriarte👋</h1>
 
+<p align="center">
+  <b>Full-Stack Junior Developer</b>
+  
+</p>
+
 <p align="center"> 
   <a href="https://www.linkedin.com/in/javier-burgos-uriarte/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
@@ -16,7 +21,10 @@
 
 ## About me 
 
-
+- 💻 **Full-Stack Developer** - I build both web and desktop applications: UI/UX design, architecture, back-end development, integration and deployment.
+- 🔭 I'm currently working on **data-portfolio**, a personal finance app built on React, TypeScript and PHP.
+- 🌱 I'm currently learning JUnit, Spring Boot and Mockito.
+- ⚡ Fun fact: I love 📕 reading, 🎞️ films and 🎮 video games.
 ---
 
 ## Tech Stack
@@ -31,7 +39,6 @@
 ![Arduino](https://img.shields.io/badge/Arduino-0fb4ba?style=flat-square&logo=arduino&logoColor=white)
 
 **Frameworks**
-
 ![Node-Red](https://img.shields.io/badge/Node-Red-ba0f31?style=flat-square&logo=nodeRed&logoColor=white)
 ![React](https://img.shields.io/badge/React-0f72a3?style=flat-square&logo=react&logoColor=white)
 ---
